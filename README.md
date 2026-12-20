@@ -31,3 +31,7 @@ Inputs are UTF-8 CSVs (optional BOM). Both files are loaded into memory. The too
 Run `python3 -m unittest -v`. Bug reports and patches are welcome. Include a minimal synthetic CSV example instead of real customer or operational data.
 
 MIT licensed.
+
+## Optional PHP import preflight
+
+[Check one incoming export before comparing](php-preflight/) without printing any CSV values.
